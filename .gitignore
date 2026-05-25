@@ -1,0 +1,46 @@
+# ── Python ──────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ─────────────────
+venv/
+env/
+.env/
+.venv/
+
+# ── Jupyter Notebook ─────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Data files (keep out of git if large) ─
+data/
+*.csv
+*.tsv
+*.xlsx
+
+# ── OS files ─────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE / Editor ─────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── Environment variables ─────────────────
+.env
+.env.local
+
+# ── Logs & temp ──────────────────────────
+*.log
+tmp/
+temp/
